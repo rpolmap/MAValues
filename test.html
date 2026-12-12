@@ -24,6 +24,14 @@
    
     <button class="back" onclick="handleBack()">←Back</button>
     <script>
+      function handleBack() {
+        if (currentIndex > 0) {
+          showPage (currentIndex - 1)
+        }
+        else {
+          window.location.href = "index.html"
+        }
+      }
     </script>
   </body>
 </html>
