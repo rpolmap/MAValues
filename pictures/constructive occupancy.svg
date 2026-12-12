@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1000"
+   height="1000"
+   viewBox="0 0 264.58333 264.58333"
+   version="1.1"
+   xmlns="http://www.w3.org/2000/svg">
+  <g>
+    <circle style="fill:#7a4423;fill-opacity:1;stroke:none" cx="132.29167" cy="132.29167" r="125.37917" />
+    <circle style="fill:none;stroke:#f4d527;stroke-width:5.29167;stroke-opacity:1" cx="132.29167" cy="132.29167" r="125.37917" />
+    <polygon style="fill:#ffffff" points="132.29,56 212.58,120 52,120" />
+    <rect style="fill:#ffffff" x="76" y="126" width="112.58" height="52" />
+    <path style="fill:#7a4423" d="M 114,178 V 150 A 18.3,18.3 0 0 1 150.6,150 V 178 Z" />
+    <path style="fill:#4cc35a" d="M 50,186 Q 132.29,164 214.58,186 V 204 H 50 Z" />
+  </g>
+</svg>
