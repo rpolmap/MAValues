@@ -37,7 +37,7 @@ button:hover {
   color: black;
   transform: scale(0.97);
 }
-.question {
+.qbox {
   font-size: min(5dvw, 32px);
   background: hwb(0 13% 87%);
   color: hwb(0 90% 10%);
