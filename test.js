@@ -9,11 +9,11 @@ async function decodeJson() {
     if (Number.isNaN(currentIndex) || currentIndex < 0 || currentIndex > data.categories.length) currentIndex = 0;
     //insert questions
     const qbox = document.getElementById('qbox')
-    const h2 = document.createElement('h2')
+    const p = document.createElement('p')
     data.categories.forEach((item, i) => { // i = current number of item
       if (i === currentIndex) {
         h2.textContent = item.text ?? "";
-        qbox.replaceChildren(h2);
+        qbox.replaceChildren(p);
       }
     });
   } catch (error) {
