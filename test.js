@@ -12,7 +12,7 @@ async function decodeJson() {
     const p = document.createElement('p')
     data.categories.forEach((item, i) => { // i = current number of item
       if (i === currentIndex) {
-        h2.textContent = item.text ?? "";
+        p.textContent = item.text ?? "";
         qbox.replaceChildren(p);
       }
     });
