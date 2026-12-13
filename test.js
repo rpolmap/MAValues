@@ -1,17 +1,23 @@
-// fetch json
+//fetch json
 async function decodeJson() {
   try {
     const content = await fetch ('/json/test.json');
-    const final = await content.json();
-    // insert questions in qbox
+    const data = await content.json();
+    //indexes
+    const params = new URLSearchParams(window.location.search);
+    let currentIndex = parseInt(params.get("index") ?? "0", 10);
+    if (Number.isNaN(currentIndex) || page < 0 || page > data.categories.length) page = 0;
+    //insert questions
     const qbox = document.getElementById('qbox')
-    final.categories.forEach(item => {  //item = everything inside categories
-      const h2 = document.createElement('h2')
-      h2.textContent = item.text
-      qbox.appendChild(h2)
+    const h2 = document.createElement('h2')
+    data.categories.forEach((item, i) => { // i = current number of item
+      if (i === currentIndex) {
+        h2.textContent = item.text ?? "";
+        qbox.replaceChildren(h2);
+      }
     });
   } catch (error) {
     console.error('Error', error);
     }
   }
-decodeJson();
+decodeJson()
