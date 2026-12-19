@@ -1,9 +1,0 @@
-\title{Test}
-\stylesheet{style.css}
-\begin{div}[qbox]
-  \begin{script}
-    load("json/test.json", "data");
-    print(data.categories[0].text);
-  \end{script}
-\end{div}
-    
