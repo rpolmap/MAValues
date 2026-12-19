@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebTeX</title>
+</head>
+<body>
+  <script src="https://rpolmap.github.io/WebTeX/dist/webtex.runtime.js"></script>
+  <script>
+    addEventListener("DOMContentLoaded", async () => {
+      const q = new URLSearchParams(location.search);
+      const raw = q.get("wtx") || location.search.slice(1) || location.hash.slice(1) || "index.wtx";
+      const file = decodeURIComponent(raw).replace(/^\/+/, "");
+      if (!file.endsWith(".wtx")) return;
+      const res = await fetch(`./${file}`);
+      if (res.ok) WebTeX.render(await res.text());
+    });
+  </script>
+</body>
+</html>
