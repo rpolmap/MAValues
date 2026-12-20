@@ -144,10 +144,20 @@ if (page === 0) {
   q2.textContent = cultureAnswers[2];
   q3.textContent = cultureAnswers[3];
 
-  q0.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[0]);
-  q1.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[1]);
-  q2.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[2]);
-  q3.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[3]);
+  q0.onclick = () => localStorage.setItem("cultureChoice", cultureValues[0]);
+  q1.onclick = () => localStorage.setItem("cultureChoice", cultureValues[1]);
+  q2.onclick = () => localStorage.setItem("cultureChoice", cultureValues[2]);
+  q3.onclick = () => localStorage.setItem("cultureChoice", cultureValues[3]);
+}
+else if (page === 1) {
+  question.textContent = questions[1];
+  q0.textContent = propertyAnswers[0];
+  q1.textContent = propertyAnswers[1];
+  q2.textContent = propertyAnswers[2];
+
+  q0.onclick = () => localStorage.setItem("propertyChoice", propertyValues[0]);
+  q1.onclick = () => localStorage.setItem("propertyChoice", propertyValues[1]);
+  q2.onclick = () => localStorage.setItem("propertyChoice", propertyValues[2]);
 }
 
 function newPage() {
