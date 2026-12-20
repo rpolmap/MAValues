@@ -141,8 +141,18 @@ let q1 = document.querySelector("#q1");
 let q2 = document.querySelector("#q2");
 let q3 = document.querySelector("#q3");
 
+question.style.display = "none";
+q0.style.display = "none";
+q1.style.display = "none";
+q2.style.display = "none";
+
 function firstPage() {
   if (page === 0) {
+    question.style.display = "";
+    q0.style.display = "";
+    q1.style.display = "";
+    q2.style.display = "";
+    
     instruction.style.display = "none";
     start.style.display = "none";
     instructionBack.style.display = "none"
