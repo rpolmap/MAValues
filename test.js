@@ -138,6 +138,7 @@ let q2 = document.querySelector("#q2");
 let q3 = document.querySelector("#q3");
 
 if (page === 0) {
+  question.textContent = questions[0];
   q0.textContent = cultureAnswers[0];
   q1.textContent = cultureAnswers[1];
   q2.textContent = cultureAnswers[2];
