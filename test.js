@@ -128,3 +128,5 @@ const focusValues = [
   "Anarcho-Frontierism",
   "Pink Capitalism"
 ];
+
+document.querySelector("qbox").textContent = questions[0];
