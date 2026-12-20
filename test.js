@@ -137,7 +137,8 @@ let q1 = document.querySelector("#q1");
 let q2 = document.querySelector("#q2");
 let q3 = document.querySelector("#q3");
 
-if (page === 0) {
+function firstPage() {
+  if (page === 0) {
   question.textContent = questions[0];
   q0.textContent = cultureAnswers[0];
   q1.textContent = cultureAnswers[1];
@@ -148,22 +149,23 @@ if (page === 0) {
   q1.onclick = () => localStorage.setItem("cultureChoice", cultureValues[1]);
   q2.onclick = () => localStorage.setItem("cultureChoice", cultureValues[2]);
   q3.onclick = () => localStorage.setItem("cultureChoice", cultureValues[3]);
-}
-else if (page === 1) {
-  question.textContent = questions[1];
-  q0.textContent = propertyAnswers[0];
-  q1.textContent = propertyAnswers[1];
-  q2.textContent = propertyAnswers[2];
-
-  q0.onclick = () => localStorage.setItem("propertyChoice", propertyValues[0]);
-  q1.onclick = () => localStorage.setItem("propertyChoice", propertyValues[1]);
-  q2.onclick = () => localStorage.setItem("propertyChoice", propertyValues[2]);
+  }
 }
 
 function newPage() {
   page += 1;
   if (page >= questions.length) {
-  window.location.href = "results.html";
-  return;
+    window.location.href = "results.html";
+    return;
+  }
+  else if (page === 1) {
+    question.textContent = questions[1];
+    q0.textContent = propertyAnswers[0];
+    q1.textContent = propertyAnswers[1];
+    q2.textContent = propertyAnswers[2];
+
+    q0.onclick = () => localStorage.setItem("propertyChoice", propertyValues[0]);
+    q1.onclick = () => localStorage.setItem("propertyChoice", propertyValues[1]);
+    q2.onclick = () => localStorage.setItem("propertyChoice", propertyValues[2]);
   }
 }
