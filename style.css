@@ -55,6 +55,24 @@ button:hover {
   max-width: 90%;
   text-align: center;
 }
+.ibox {
+  font-size: min(5dvw, 32px);
+  background: hwb(0 13% 87%);
+  color: hwb(0 90% 10%);
+  font-family: "Quicksand", sans-serif;
+  font-weight: bold;
+  width: min(200dvw, 800px);
+  padding-top: min(5dvw, 27px);
+  padding-bottom: min(5dvw, 27px);
+  border: none;
+  display: block;
+  border-radius: min(6dvw, 32px);
+  overflow: hidden;
+  margin: 0 auto;
+  margin-bottom: min(6dvw, 32px);
+  max-width: 90%;
+  text-align: center;
+}
 a {
   text-decoration: none;
 }
