@@ -131,6 +131,11 @@ const focusValues = [
 
 let page = 0;
 
+if (page >= questions.lenght) {
+  window.location.href = "results.html";
+  return;
+}
+
 let question = document.querySelector("#question")
 let q0 = document.querySelector("#q0");
 let q1 = document.querySelector("#q1");
