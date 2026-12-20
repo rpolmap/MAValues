@@ -145,10 +145,10 @@ function firstPage() {
   q2.textContent = cultureAnswers[2];
   q3.textContent = cultureAnswers[3];
 
-  q0.onclick = () => localStorage.setItem("cultureChoice", cultureValues[0]);
-  q1.onclick = () => localStorage.setItem("cultureChoice", cultureValues[1]);
-  q2.onclick = () => localStorage.setItem("cultureChoice", cultureValues[2]);
-  q3.onclick = () => localStorage.setItem("cultureChoice", cultureValues[3]);
+  q0.onclick = () => localStorage.setItem("cultureChoice", cultureValues[0]) && newPage();
+  q1.onclick = () => localStorage.setItem("cultureChoice", cultureValues[1]) && newPage();
+  q2.onclick = () => localStorage.setItem("cultureChoice", cultureValues[2]) && newPage();
+  q3.onclick = () => localStorage.setItem("cultureChoice", cultureValues[3]) && newPage();
   }
 }
 
@@ -164,8 +164,8 @@ function newPage() {
     q1.textContent = propertyAnswers[1];
     q2.textContent = propertyAnswers[2];
 
-    q0.onclick = () => localStorage.setItem("propertyChoice", propertyValues[0]);
-    q1.onclick = () => localStorage.setItem("propertyChoice", propertyValues[1]);
-    q2.onclick = () => localStorage.setItem("propertyChoice", propertyValues[2]);
+    q0.onclick = () => localStorage.setItem("propertyChoice", propertyValues[0]) && newPage();
+    q1.onclick = () => localStorage.setItem("propertyChoice", propertyValues[1]) && newPage();
+    q2.onclick = () => localStorage.setItem("propertyChoice", propertyValues[2]) && newPage();
   }
 }
