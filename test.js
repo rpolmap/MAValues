@@ -187,5 +187,85 @@ function newPage() {
     q1.onclick = () => { localStorage.setItem("propertyChoice", propertyValues[1]); newPage(); };
     q2.onclick = () => { localStorage.setItem("propertyChoice", propertyValues[2]); newPage(); };
   }
-  
+    else if (page === 2) {
+    question.textContent = questions[2];
+    q0.textContent = financingAnswers[0];
+    q1.textContent = financingAnswers[1];
+    q2.textContent = financingAnswers[2];
+
+    q0.onclick = () => { localStorage.setItem("financingChoice", financingValues[0]); newPage(); };
+    q1.onclick = () => { localStorage.setItem("financingChoice", financingValues[1]); newPage(); };
+    q2.onclick = () => { localStorage.setItem("financingChoice", financingValues[2]); newPage(); };
+  }
+  else if (page === 3) {
+    question.textContent = questions[3];
+    q0.textContent = pricingAnswers[0];
+    q1.textContent = pricingAnswers[1];
+    q2.textContent = pricingAnswers[2];
+
+    q0.onclick = () => { localStorage.setItem("pricingChoice", pricingValues[0]); newPage(); };
+    q1.onclick = () => { localStorage.setItem("pricingChoice", pricingValues[1]); newPage(); };
+    q2.onclick = () => { localStorage.setItem("pricingChoice", pricingValues[2]); newPage(); };
+  }
+  else if (page === 4) {
+    question.textContent = questions[4];
+    q0.textContent = workplaceStructureAnswers[0];
+    q1.textContent = workplaceStructureAnswers[1];
+    q2.textContent = workplaceStructureAnswers[2];
+    q3.textContent = workplaceStructureAnswers[3];
+    q3.style.display = "";
+
+    q0.onclick = () => { localStorage.setItem("workplaceStructureChoice", workplaceStructureValues[0]); newPage(); };
+    q1.onclick = () => { localStorage.setItem("workplaceStructureChoice", workplaceStructureValues[1]); newPage(); };
+    q2.onclick = () => { localStorage.setItem("workplaceStructureChoice", workplaceStructureValues[2]); newPage(); };
+    q3.onclick = () => { localStorage.setItem("workplaceStructureChoice", workplaceStructureValues[3]); newPage(); };
+  }
+  else if (page === 5) {
+    question.textContent = questions[5];
+    q0.textContent = tacticAnswers[0];
+    q1.textContent = tacticAnswers[1];
+    q2.textContent = tacticAnswers[2];
+    q3.textContent = tacticAnswers[3];
+
+    q0.onclick = () => { localStorage.setItem("tacticChoice", tacticValues[0]); newPage(); };
+    q1.onclick = () => { localStorage.setItem("tacticChoice", tacticValues[1]); newPage(); };
+    q2.onclick = () => { localStorage.setItem("tacticChoice", tacticValues[2]); newPage(); };
+    q3.onclick = () => { localStorage.setItem("tacticChoice", tacticValues[3]); newPage(); };
+  }
+  else if (page === 6) {
+    question.textContent = questions[6];
+    q0.textContent = communitiesAnswers[0];
+    q1.textContent = communitiesAnswers[1];
+    q2.textContent = communitiesAnswers[2];
+    q3.textContent = communitiesAnswers[3];
+
+    q0.onclick = () => { localStorage.setItem("communitiesChoice", communitiesValues[0]); newPage(); };
+    q1.onclick = () => { localStorage.setItem("communitiesChoice", communitiesValues[1]); newPage(); };
+    q2.onclick = () => { localStorage.setItem("communitiesChoice", communitiesValues[2]); newPage(); };
+    q3.onclick = () => { localStorage.setItem("communitiesChoice", communitiesValues[3]); newPage(); };
+  }
+  else if (page === 7) {
+    question.textContent = questions[7];
+    q0.textContent = wageModelAnswers[0];
+    q1.textContent = wageModelAnswers[1];
+    q2.style.display = "none";
+    q3.style.display = "none";
+
+    q0.onclick = () => { localStorage.setItem("wageModelChoice", wageModelValues[0]); newPage(); };
+    q1.onclick = () => { localStorage.setItem("wageModelChoice", wageModelValues[1]); newPage(); };
+  }
+  else if (page === 8) {
+    question.textContent = questions[8];
+    q0.textContent = focusAnswers[0];
+    q1.textContent = focusAnswers[1];
+    q2.textContent = focusAnswers[2];
+    q3.textContent = focusAnswers[3];
+    q2.style.display = "";
+    q3.style.display = "";
+
+    q0.onclick = () => { localStorage.setItem("focusChoice", focusValues[0]); newPage(); };
+    q1.onclick = () => { localStorage.setItem("focusChoice", focusValues[1]); newPage(); };
+    q2.onclick = () => { localStorage.setItem("focusChoice", focusValues[2]); newPage(); };
+    q3.onclick = () => { localStorage.setItem("focusChoice", focusValues[3]); newPage(); };
+  }
 }
