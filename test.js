@@ -140,15 +140,18 @@ let question = document.querySelector("#question")
 let q0 = document.querySelector("#q0");
 let q1 = document.querySelector("#q1");
 let q2 = document.querySelector("#q2");
-let q3 = document.querySelector("#q3")
+let q3 = document.querySelector("#q3");
 
-q0.textContent = cultureAnswers[0];
-q1.textContent = cultureAnswers[1];
-q2.textContent = cultureAnswers[2];
+if (page = 0) {
+  q0.textContent = cultureAnswers[0];
+  q1.textContent = cultureAnswers[1];
+  q2.textContent = cultureAnswers[2];
 
-q0.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[0]);
-q1.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[1]);
-q2.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[2]);
+  q0.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[0]);
+  q1.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[1]);
+  q2.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[2]);
+
+}
 
 function newPage() {
   page += 1;
