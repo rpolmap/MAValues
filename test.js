@@ -151,10 +151,10 @@ function firstPage() {
     q2.textContent = cultureAnswers[2];
     q3.textContent = cultureAnswers[3];
 
-    q0.onclick = () => localStorage.setItem("cultureChoice", cultureValues[0]) && newPage();
-    q1.onclick = () => localStorage.setItem("cultureChoice", cultureValues[1]) && newPage();
-    q2.onclick = () => localStorage.setItem("cultureChoice", cultureValues[2]) && newPage();
-    q3.onclick = () => localStorage.setItem("cultureChoice", cultureValues[3]) && newPage();
+    q0.onclick = () => { localStorage.setItem("cultureChoice", cultureValues[0]); newPage(); };
+    q1.onclick = () => { localStorage.setItem("cultureChoice", cultureValues[1]); newPage(); };
+    q2.onclick = () => { localStorage.setItem("cultureChoice", cultureValues[2]); newPage(); };
+    q3.onclick = () => { localStorage.setItem("cultureChoice", cultureValues[3]); newPage(); };
   }
 }
 
