@@ -131,7 +131,7 @@ const focusValues = [
 
 let page = 0;
 
-if (page >= questions.lenght) {
+if (page >= questions.lengh) {
   window.location.href = "results.html";
   return;
 }
@@ -142,15 +142,16 @@ let q1 = document.querySelector("#q1");
 let q2 = document.querySelector("#q2");
 let q3 = document.querySelector("#q3");
 
-if (page = 0) {
+if (page === 0) {
   q0.textContent = cultureAnswers[0];
   q1.textContent = cultureAnswers[1];
   q2.textContent = cultureAnswers[2];
+  q3.textContent = cultureAnswers[3];
 
   q0.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[0]);
   q1.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[1]);
   q2.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[2]);
-
+  q3.onclick = () => localStorage.setItem("cultureChoice", cultureAnswers[3]);
 }
 
 function newPage() {
