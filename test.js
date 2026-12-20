@@ -145,6 +145,7 @@ question.style.display = "none";
 q0.style.display = "none";
 q1.style.display = "none";
 q2.style.display = "none";
+q3.style.display = "none";
 
 function firstPage() {
   if (page === 0) {
@@ -152,6 +153,7 @@ function firstPage() {
     q0.style.display = "";
     q1.style.display = "";
     q2.style.display = "";
+    q3.style.display = "";
     
     instruction.style.display = "none";
     start.style.display = "none";
