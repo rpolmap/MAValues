@@ -129,7 +129,17 @@ const focusValues = [
   "Pink Capitalism"
 ];
 
+
 document.querySelector("#culture").textContent = questions[0];
-document.querySelector("#c0").textContent = cultureAnswers[0];
-document.querySelector("#c1").textContent = cultureAnswers[1];
-document.querySelector("#c2").textContent = cultureAnswers[2];
+
+const c0 = document.querySelector("#c0");
+const c1 = document.querySelector("#c1");
+const c2 = document.querySelector("#c2");
+
+c0.textContent = cultureAnswers[0];
+c1.textContent = cultureAnswers[1];
+c2.textContent = cultureAnswers[2];
+
+c0.onclick = () => localStorage.setItem("cultureChoice", c0.textContent);
+c1.onclick = () => localStorage.setItem("cultureChoice", c1.textContent);
+c2.onclick = () => localStorage.setItem("cultureChoice", c2.textContent);
