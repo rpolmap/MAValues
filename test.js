@@ -171,9 +171,10 @@ function newPage() {
     q0.textContent = propertyAnswers[0];
     q1.textContent = propertyAnswers[1];
     q2.textContent = propertyAnswers[2];
+    q3.style.display = "";
 
-    q0.onclick = () => localStorage.setItem("propertyChoice", propertyValues[0]) && newPage();
-    q1.onclick = () => localStorage.setItem("propertyChoice", propertyValues[1]) && newPage();
-    q2.onclick = () => localStorage.setItem("propertyChoice", propertyValues[2]) && newPage();
+    q0.onclick = () => { localStorage.setItem("propertyChoice", propertyValues[0]); newPage(); };
+    q1.onclick = () => { localStorage.setItem("propertyChoice", propertyValues[1]); newPage(); };
+    q2.onclick = () => { localStorage.setItem("propertyChoice", propertyValues[2]); newPage(); };
   }
 }
