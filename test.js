@@ -129,4 +129,4 @@ const focusValues = [
   "Pink Capitalism"
 ];
 
-document.querySelector("qbox").textContent = questions[0];
+document.querySelector("#culture").textContent = questions[0];
