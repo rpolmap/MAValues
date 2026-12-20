@@ -187,4 +187,5 @@ function newPage() {
     q1.onclick = () => { localStorage.setItem("propertyChoice", propertyValues[1]); newPage(); };
     q2.onclick = () => { localStorage.setItem("propertyChoice", propertyValues[2]); newPage(); };
   }
+  
 }
