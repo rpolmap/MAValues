@@ -131,6 +131,7 @@ const focusValues = [
 
 const instruction = document.querySelector("#instruction");
 const start = document.querySelector("#start");
+const instructionBack = document.querySelector("#back")
 
 let page = 0;
 
@@ -144,6 +145,7 @@ function firstPage() {
   if (page === 0) {
     instruction.style.display = "none";
     start.style.display = "none";
+    instructionBack.style.display = "none"
     
     question.textContent = questions[0];
     q0.textContent = cultureAnswers[0];
