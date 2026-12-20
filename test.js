@@ -1,23 +1,130 @@
-//fetch json
-async function decodeJson() {
-  try {
-    const content = await fetch ('/json/test.json');
-    const data = await content.json();
-    //indexes
-    const params = new URLSearchParams(window.location.search);
-    let currentIndex = parseInt(params.get("index") ?? "0", 10);
-    if (Number.isNaN(currentIndex) || currentIndex < 0 || currentIndex > data.categories.length) currentIndex = 0;
-    //insert questions
-    const qbox = document.getElementById('qbox')
-    const p = document.createElement('p')
-    data.categories.forEach((item, i) => { // i = current number of item
-      if (i === currentIndex) {
-        p.textContent = item.text ?? "";
-        qbox.replaceChildren(p);
-      }
-    });
-  } catch (error) {
-    console.error('Error', error);
-    }
-  }
-decodeJson()
+const categoryId = [
+  "culture",
+  "property",
+  "financing",
+  "pricing",
+  "workplace structure",
+  "tactic",
+  "communities",
+  "wage model",
+  "focus"
+];
+
+const questions = [
+  "What view on culture should the ideal society have?",
+  "How should private property be defined?",
+  "How should public property be financed?",
+  "How should prices be determined in the free market?",
+  "How should the ideal workplace look like?",
+  "How should Market Anarchy be reached?",
+  "How should towns and settlements look like and work?",
+  "How should workers receive payment for their work?",
+  "What should the main focus of an individual be?"
+];
+
+const cultureAnswers = [
+  "We should develop a future with no traditionalist inequality while only keeping non-exploitive cultural elements",
+  "We should find a balance between tradition and some traditional views and progress",
+  "We should continue scientific progress, but keep traditional views and customs",
+  "We should return to the wisdom of the past and reject the weak modern views that damage our bonds"
+];
+const cultureValues = [
+  "Progressive",
+  "Moderate",
+  "Conservative",
+  "Traditionalist"
+];
+
+const propertyAnswers = [
+  "Private Property is land you homestead or buy and remains yours until you voluntarily transfer ownership of it",
+  "Private Property is land you live in, use or actively finance/maintain and can be rehomesteaded by anyone else if you abondon it",
+  "There is no private property, only possesion you actively live in or use that can be rehomesteaded by anyone else if you stop using it for yourself"
+];
+const propertyValues = [
+  "Lockean Homesteading",
+  "Constructive Occupancy",
+  "Occupancy & Use"
+];
+
+const financingAnswers = [
+  "You should directly or indirecly pay a price set by the property owner for everything you use",
+  "Public property should be finananced from a mutual community bank based on voluntary donatations",
+  "There should be a Land Value Tax for unimproved property used to finance public property"
+];
+const financingValues = [
+  "Payment for Usage",
+  "Mutual Bank",
+  "Land Value Tax"
+];
+
+const pricingAnswers = [
+  "Prices should be set by consumers & sellers competing with each other based on Supply & Demand",
+  "Prices will correspond to the cost of production and labour in an absolute free market with little to no space for profit while relying on Supply & Demand",
+  "Prices should be based on the time of production and labour needed to produce the product"
+];
+const pricingValues = [
+  "Profit-Based Supply & Demand",
+  "Cost-Driven Supply & Demand",
+  "Labour Theory of Value"
+];
+
+const workplaceStructureAnswers = [
+  "Hierarchies should stay intact, as businesses owners should have full control over all their workers",
+  "Hierarchies should stay intact with Worker Unions making compromises with company owners over important decisions",
+  "The Workplace should become Heterarchical with Workers in certain areas deciding about decisions in their area together",
+  "The Workplace should become Heterarchical with Workers democratically deciding over important decisions"
+];
+const workplaceStructureValues = [
+  "Hierarchical",
+  "Unionism",
+  "Horizontal Self-Employment",
+  "Democratic Workplace"
+];
+
+const tacticAnswers = [
+  "Already existing democratic foundations should be used to gain popularity and reach the ideal system",
+  "The State should be dismantled with the help of black markets",
+  "We should start a revolution to overthrow the government and reach the ideal system",
+  "We should form voluntary communities based on mutual aid that would outperform the state in efficiency and eventually replace it"
+];
+const tacticValues = [
+  "Democracy",
+  "Counter-Economics",
+  "Revolution",
+  "Gradualism"
+];
+
+const communitiesAnswers = [
+  "There should be communities of people with similar culture and interests living on their own property within the settlement",
+  "There should be communities for mutual ownership and financing of public property",
+  "There should be loyal community with a symbolic  and voluntary king or queen preserving the culture and caring for the people",
+  "Everyone should live on their own property only interfering with others when needed"
+];
+const communitiesValues = [
+  "Covenant Communities",
+  "Cooperative Communities",
+  "Symbolic Monarchism",
+  "Atomic Individualism"
+];
+
+const wageModelAnswers = [
+  "There should be set monthly or yearly wages a worker receives",
+  "Workers should receive wages based on the profit of their company and their role in the company"
+];
+const wageModelValues = [
+  "Traditional Wages",
+  "Profit-Based Earnings"
+];
+
+const focusAnswers = [
+  "Living under a free market and being successful",
+  "There should be no duty or morality. Everyone should do whatever they feel is right with no universal right and wrong",
+  "Leaving Earth and settling as far from civilization as possible for maximum individual freedom",
+  "Absolute worldwide LGBTQ rights and culture incorporated into Capitalism"
+];
+const focusValues = [
+  "none",
+  "Egoism",
+  "Anarcho-Frontierism",
+  "Pink Capitalism"
+];
