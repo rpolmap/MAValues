@@ -130,3 +130,6 @@ const focusValues = [
 ];
 
 document.querySelector("#culture").textContent = questions[0];
+document.querySelector("#c0").textContent = cultureAnswers[0];
+document.querySelector("#c1").textContent = cultureAnswers[1];
+document.querySelector("#c2").textContent = cultureAnswers[2];
