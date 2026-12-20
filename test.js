@@ -129,9 +129,12 @@ const focusValues = [
   "Pink Capitalism"
 ];
 
+const instruction = document.querySelector("#instruction");
+const start = document.querySelector("#start");
+
 let page = 0;
 
-let question = document.querySelector("#question")
+let question = document.querySelector("#question");
 let q0 = document.querySelector("#q0");
 let q1 = document.querySelector("#q1");
 let q2 = document.querySelector("#q2");
@@ -139,16 +142,19 @@ let q3 = document.querySelector("#q3");
 
 function firstPage() {
   if (page === 0) {
-  question.textContent = questions[0];
-  q0.textContent = cultureAnswers[0];
-  q1.textContent = cultureAnswers[1];
-  q2.textContent = cultureAnswers[2];
-  q3.textContent = cultureAnswers[3];
+    instruction.style.display = "none";
+    start.style.display = "none";
+    
+    question.textContent = questions[0];
+    q0.textContent = cultureAnswers[0];
+    q1.textContent = cultureAnswers[1];
+    q2.textContent = cultureAnswers[2];
+    q3.textContent = cultureAnswers[3];
 
-  q0.onclick = () => localStorage.setItem("cultureChoice", cultureValues[0]) && newPage();
-  q1.onclick = () => localStorage.setItem("cultureChoice", cultureValues[1]) && newPage();
-  q2.onclick = () => localStorage.setItem("cultureChoice", cultureValues[2]) && newPage();
-  q3.onclick = () => localStorage.setItem("cultureChoice", cultureValues[3]) && newPage();
+    q0.onclick = () => localStorage.setItem("cultureChoice", cultureValues[0]) && newPage();
+    q1.onclick = () => localStorage.setItem("cultureChoice", cultureValues[1]) && newPage();
+    q2.onclick = () => localStorage.setItem("cultureChoice", cultureValues[2]) && newPage();
+    q3.onclick = () => localStorage.setItem("cultureChoice", cultureValues[3]) && newPage();
   }
 }
 
