@@ -321,12 +321,15 @@ if (wageModelChoice === "Profit-Based Earnings") {
   anarchoFrontierismScore += 3;
 }
 
+let anarchistScore;
+let nonAnarchistScore;
+let personalityScore;
 let anarchistClosestMatch;
 let nonAnarchistClosestMatch;
 let personalityClosestMatch;
 
 if(focusChoice === "none") {
-  const anarchistScore = {
+  anarchistScore = {
     hoppeanism: hoppeanismScore,
     rothbardianism: rothbardianismScore,
     leftRothbardianism: leftRothbardianismScore,
@@ -338,7 +341,7 @@ if(focusChoice === "none") {
   anarchistClosestMatch = Object.entries(anarchistScore)
   .sort((a, b) => b[1] - a[1])[0][0];
   
-  const nonAnarchistScore = {
+  nonAnarchistScore = {
     minarchism: MinarchismScore,
     geolibertarianism: geolibertarianismScore,
     marketMinarchoSocialism: marketMinarchoSocialismScore,
@@ -347,7 +350,7 @@ if(focusChoice === "none") {
   nonAnarchistClosestMatch = Object.entries(nonAnarchistScore)
   .sort((a, b) => b[1] - a[1])[0][0];
 
-  const personalityScore = {
+  personalityScore = {
     hansHermannHoppe: hansHermannHoppeScore,
     murrayRothbard: murrayRothbardScore,
     samuelEdwardKonkin: samuelEdwardKonkinScore,
@@ -368,7 +371,7 @@ else if (focusChoice === "Egoism" || focusChoice === "Anarcho-Frontierism" || fo
   else if (focusChoice === "Pink Capitalism") {
     PinkCapitalismScore += 3;
   }
-  const anarchistScore = {
+  anarchistScore = {
     hoppeanism: hoppeanismScore,
     rothbardianism: rothbardianismScore,
     leftRothbardianism: leftRothbardianismScore,
@@ -384,7 +387,7 @@ else if (focusChoice === "Egoism" || focusChoice === "Anarcho-Frontierism" || fo
   .sort((a, b) => b[1] - a[1])[0][0];
   
   if (focusChoice != "Egoism") {
-    const nonAnarchistScore = {
+    nonAnarchistScore = {
     minarchism: MinarchismScore,
     geolibertarianism: geolibertarianismScore,
     marketMinarchoSocialism: marketMinarchoSocialismScore,
@@ -396,7 +399,7 @@ else if (focusChoice === "Egoism" || focusChoice === "Anarcho-Frontierism" || fo
   else {
     nonAnarchistClosestMatch = "Objectivism"
   }
-  const personalityScore = {
+  personalityScore = {
     hansHermannHoppe: hansHermannHoppeScore,
     murrayRothbard: murrayRothbardScore,
     samuelEdwardKonkin: samuelEdwardKonkinScore,
@@ -406,6 +409,14 @@ else if (focusChoice === "Egoism" || focusChoice === "Anarcho-Frontierism" || fo
   };
   personalityClosestMatch = Object.entries(personalityScore)
   .sort((a, b) => b[1] - a[1])[0][0];
+}
+if (anarchistClosestMatch === "geoanarchism" && financingChoice != "Land Value Tax") {
+  anarchistClosestMatch = Object.entries(anarchistScore)
+  .sort((a, b) => b[1] - a[1])[1][0];
+}
+if (nonAnarchistClosestMatch === "geolibertarianism" && financingChoice != "Land Value Tax") {
+  nonAnarchistClosestMatch = Object.entries(nonAnarchistScore)
+  .sort((a, b) => b[1] - a[1])[1][0];
 }
 
 let anarchistClosest = document.querySelector("#anarchistClosest")
