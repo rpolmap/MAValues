@@ -358,7 +358,16 @@ if(focusChoice === "none") {
   personalityClosestMatch = Object.entries(personalityScore)
   .sort((a, b) => b[1] - a[1])[0][0];
 }
-else if(focusChoice === "Egoism" || focusChoice === "Anarcho-Frontierism" || focusChoice === "Pink Capitalism") {
+else if (focusChoice === "Egoism" || focusChoice === "Anarcho-Frontierism" || focusChoice === "Pink Capitalism") {
+  if (focusChoice === "Egoism") {
+    egoismScore += 3;
+  }
+  else if (focusChoice === "Anarcho-Frontierism") {
+    anarchoFrontierismScore += 3;
+  }
+  else if (focusChoice === "Pink Capitalism") {
+    PinkCapitalismScore += 3;
+  }
   const anarchistScore = {
     hoppeanism: hoppeanismScore,
     rothbardianism: rothbardianismScore,
@@ -385,7 +394,7 @@ else if(focusChoice === "Egoism" || focusChoice === "Anarcho-Frontierism" || foc
   .sort((a, b) => b[1] - a[1])[0][0];
   }
   else {
-    nonAnarchistClosestMatch = "egoism"
+    nonAnarchistClosestMatch = "Objectivism"
   }
   const personalityScore = {
     hansHermannHoppe: hansHermannHoppeScore,
