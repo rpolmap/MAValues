@@ -398,3 +398,6 @@ else if(focusChoice === "Egoism" || focusChoice === "Anarcho-Frontierism" || foc
   personalityClosestMatch = Object.entries(personalityScore)
   .sort((a, b) => b[1] - a[1])[0][0];
 }
+
+let anarchistClosest = document.querySelector("#anarchistClosest")
+anarchistClosest.textContent = anarchistClosestMatch
