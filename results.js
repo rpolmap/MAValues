@@ -338,6 +338,44 @@ if(focusChoice === "none") {
     libertarianMonarchismScore
   );
   const personalityClosestMatch = Math.max(
-    
+    hansHermannHoppeScore,
+    murrayRothbardScore,
+    samuelEdwardKonkinScore,
+    benjaminTuckerScore,
+    pierreJosephProudhonScore,
+    kevinCarsonScore
+  )
+}
+else if(focusChoice === "Egoism" || "Anarcho-Frontierism" || "Pink Capitalism") {
+  const anarchistClosestMatch = Math.max(
+    hoppeanismScore,
+    rothbardianismScore,
+    leftRothbardianismScore,
+    agorismScore,
+    GeoanarchismScore,
+    mutualismScore,
+    anarchoMonarchismScore,
+    EgoismScore,
+    anarchoFrontierismScore,
+    PinkCapitalismScore
+  );
+  if (focusChoice != "Egoism") {
+    const nonAnarchistClosestMatch = Math.max(
+    MinarchismScore,
+    geolibertarianismScore,
+    marketMinarchoSocialismScore,
+    libertarianMonarchismScore
+  );
+  }
+  else {
+    const nonAnarchistClosestMatch = "Egoism"
+  }
+  const personalityClosestMatch = Math.max(
+    hansHermannHoppeScore,
+    murrayRothbardScore,
+    samuelEdwardKonkinScore,
+    benjaminTuckerScore,
+    pierreJosephProudhonScore,
+    kevinCarsonScore
   )
 }
