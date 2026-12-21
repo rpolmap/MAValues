@@ -6,7 +6,7 @@ const workplaceStructureChoice = localStorage.getItem("WorkplaceStructureChoice"
 const tacticChoice = localStorage.getItem("tacticChoice");
 const communitiesChoice = localStorage.getItem("communitiesChoice");
 const wageModelChoice = localStorage.getItem("wageModelChoice");
-const focusChoice = localStorage.getItem()("focusChoice");
+const focusChoice = localStorage.getItem("focusChoice");
 
 let hoppeanismScore = 0;
 let rothbardianismScore = 0;
@@ -15,7 +15,7 @@ let agorismScore = 0;
 let GeoanarchismScore = 0;
 let mutualismScore = 0;
 let anarchoMonarchismScore = 0;
-let EgoismScore = 0;
+let egoismScore = 0;
 let anarchoFrontierismScore = 0;
 let PinkCapitalismScore = 0;
 
@@ -321,61 +321,80 @@ if (wageModelChoice === "Profit-Based Earnings") {
   anarchoFrontierismScore += 3;
 }
 
+let anarchistClosestMatch;
+let nonAnarchistClosestMatch;
+let personalityClosestMatch;
+
 if(focusChoice === "none") {
-  const anarchistClosestMatch = Math.max(
-    hoppeanismScore,
-    rothbardianismScore,
-    leftRothbardianismScore,
-    agorismScore,
-    GeoanarchismScore,
-    mutualismScore,
-    anarchoMonarchismScore
-  );
-  const nonAnarchistClosestMatch = Math.max(
-    MinarchismScore,
-    geolibertarianismScore,
-    marketMinarchoSocialismScore,
-    libertarianMonarchismScore
-  );
-  const personalityClosestMatch = Math.max(
-    hansHermannHoppeScore,
-    murrayRothbardScore,
-    samuelEdwardKonkinScore,
-    benjaminTuckerScore,
-    pierreJosephProudhonScore,
-    kevinCarsonScore
-  )
+  const anarchistScore = {
+    hoppeanism: hoppeanismScore,
+    rothbardianism: rothbardianismScore,
+    leftRothbardianism: leftRothbardianismScore,
+    agorism: agorismScore,
+    geoanarchism: GeoanarchismScore,
+    mutualism: mutualismScore,
+    anarchoMonarchism: anarchoMonarchismScore
+  };
+  anarchistClosestMatch = Object.entries(anarchistScore)
+  .sort((a, b) => b[1] - a[1])[0][0];
+  
+  const nonAnarchistScore = {
+    minarchism: MinarchismScore,
+    geolibertarianism: geolibertarianismScore,
+    marketMinarchoSocialism: marketMinarchoSocialismScore,
+    libertarianMonarchism: libertarianMonarchismScore
+  };
+  nonAnarchistClosestMatch = Object.entries(nonAnarchistScore)
+  .sort((a, b) => b[1] - a[1])[0][0];
+
+  const personalityScore = {
+    hansHermannHoppe: hansHermannHoppeScore,
+    murrayRothbard: murrayRothbardScore,
+    samuelEdwardKonkin: samuelEdwardKonkinScore,
+    benjaminTucker: benjaminTuckerScore,
+    pierreJosephProudhon: pierreJosephProudhonScore,
+    kevinCarson: kevinCarsonScore
+  };
+  personalityClosestMatch = Object.entries(personalityScore)
+  .sort((a, b) => b[1] - a[1])[0][0];
 }
-else if(focusChoice === "Egoism" || "Anarcho-Frontierism" || "Pink Capitalism") {
-  const anarchistClosestMatch = Math.max(
-    hoppeanismScore,
-    rothbardianismScore,
-    leftRothbardianismScore,
-    agorismScore,
-    GeoanarchismScore,
-    mutualismScore,
-    anarchoMonarchismScore,
-    EgoismScore,
-    anarchoFrontierismScore,
-    PinkCapitalismScore
-  );
+else if(focusChoice === "Egoism" || focusChoice === "Anarcho-Frontierism" || focusChoice === "Pink Capitalism") {
+  const anarchistScore = {
+    hoppeanism: hoppeanismScore,
+    rothbardianism: rothbardianismScore,
+    leftRothbardianism: leftRothbardianismScore,
+    agorism: agorismScore,
+    geoanarchism: GeoanarchismScore,
+    mutualism: mutualismScore,
+    anarchoMonarchism: anarchoMonarchismScore,
+    egoism: egoismScore,
+    anarchoFrontierism: anarchoFrontierismScore,
+    pinkCapitalism: PinkCapitalismScore
+  };
+  anarchistClosestMatch = Object.entries(anarchistScore)
+  .sort((a, b) => b[1] - a[1])[0][0];
+  
   if (focusChoice != "Egoism") {
-    const nonAnarchistClosestMatch = Math.max(
-    MinarchismScore,
-    geolibertarianismScore,
-    marketMinarchoSocialismScore,
-    libertarianMonarchismScore
-  );
+    const nonAnarchistScore = {
+    minarchism: MinarchismScore,
+    geolibertarianism: geolibertarianismScore,
+    marketMinarchoSocialism: marketMinarchoSocialismScore,
+    libertarianMonarchism: libertarianMonarchismScore
+  };
+  nonAnarchistClosestMatch = Object.entries(nonAnarchistScore)
+  .sort((a, b) => b[1] - a[1])[0][0];
   }
   else {
-    const nonAnarchistClosestMatch = "Egoism"
+    nonAnarchistClosestMatch = "egoism"
   }
-  const personalityClosestMatch = Math.max(
-    hansHermannHoppeScore,
-    murrayRothbardScore,
-    samuelEdwardKonkinScore,
-    benjaminTuckerScore,
-    pierreJosephProudhonScore,
-    kevinCarsonScore
-  )
+  const personalityScore = {
+    hansHermannHoppe: hansHermannHoppeScore,
+    murrayRothbard: murrayRothbardScore,
+    samuelEdwardKonkin: samuelEdwardKonkinScore,
+    benjaminTucker: benjaminTuckerScore,
+    pierreJosephProudhon: pierreJosephProudhonScore,
+    kevinCarson: kevinCarsonScore
+  };
+  personalityClosestMatch = Object.entries(personalityScore)
+  .sort((a, b) => b[1] - a[1])[0][0];
 }
