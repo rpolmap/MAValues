@@ -139,7 +139,7 @@ a {
   height: auto;
 }
 p {
-  font-size: min(4dvw, 24px);
+  font-size: min(6dvw, 24px);
   color: hwb(0 90% 10%);
   font-family: "Quicksand", sans-serif;
   text-align: center;
