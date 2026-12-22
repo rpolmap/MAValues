@@ -134,3 +134,13 @@ a {
   width: min(18dvw, 140px);
   height: auto;
 }
+.valueSymbol {
+  width: min(18dvw, 140px);
+  height: auto;
+}
+p {
+  font-size: min(4dvw, 24px);
+  color: hwb(0 90% 10%);
+  font-family: "Quicksand", sans-serif;
+  text-align: center;
+}
