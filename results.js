@@ -421,3 +421,81 @@ if (nonAnarchistClosestMatch === "Geolibertarianism" && financingChoice != "Land
 
 let anarchistClosest = document.querySelector("#anarchistClosest")
 anarchistClosest.textContent = anarchistClosestMatch
+
+const cultureSymbol = {
+  "Conservative": "pictures/conservative.svg",
+  "Traditionalist": "pictures/traditionalist.svg",
+  "Progressive": "pictures/progressive.svg",
+  "Moderate": "pictures/moderate.svg"
+}
+const propertySymbol = {
+  "Lockean Homesteading": "pictures/lockean homesteading.svg",
+  "Constructive Occupancy": "pictures/constructive occupancy.svg",
+  "Occupancy & Use": "pictures/occupancy and use.svg"
+}
+const financingSymbol = {
+  "Payment for Usage": "pictures/payment for usage.svg",
+  "Mutual Bank": "pictures/mutual credit.svg",
+  "Land Value Tax": "pictures/land-value-tax.svg"
+}
+const pricingSymbol = {
+  "Profit-Based Supply & Demand": "pictures/Profit Based Supply and Demand.svg",
+  "Cost-Driven Supply & Demand": "pictures/cost driven supply and demand.svg",
+  "Labour Theory of Value": "pictures/labour theory of value.svg"
+}
+const workplaceStructureSymbol = {
+  "Hierarchical": "pictures/hierarchial.svg",
+  "Unionism": "pictures/unionism.svg",
+  "Horizontal Self-Employment": "pictures/horizontal self employment.svg",
+  "Democratic Workplace": "pictures/democratic workplace.svg"
+}
+const tacticSymbol = {
+  "Democracy": "pictures/democracy.svg",
+  "Counter-Economics": "pictures/counter economics.svg",
+  "Gradualism": "pictures/gradualism.svg",
+  "Revolution": "pictures/revolution.svg"
+}
+const communitiesSymbol = {
+  "Covenant Communities": "pictures/covenant communities.svg",
+  "Atomic Individualism": "pictures/atomic Individualism.svg",
+  "Cooperative Communities": "pictures/cooperative communities.svg",
+  "Symbolic Monarchism": "pictures/symbolic monarchism.svg"
+}
+const wageModelSymbol = {
+  "Traditional Wages": "pictures/traditional wages.svg",
+  "Profit-Based Earnings": "pictures/profit based wages.svg"
+}
+
+const vs1 = document.querySelector("#vs1");
+const vs2 = document.querySelector("#vs2");
+const vs3 = document.querySelector("#vs3");
+const vs4 = document.querySelector("#vs4");
+const vs5 = document.querySelector("#vs5");
+const vs6 = document.querySelector("#vs6");
+const vs7 = document.querySelector("#vs7");
+const vs8 = document.querySelector("#vs8");
+const vt1 = document.querySelector("#vt1");
+const vt2 = document.querySelector("#vt2");
+const vt3 = document.querySelector("#vt3");
+const vt4 = document.querySelector("#vt4");
+const vt5 = document.querySelector("#vt5");
+const vt6 = document.querySelector("#vt6");
+const vt7 = document.querySelector("#vt7");
+const vt8 = document.querySelector("#vt8");
+
+vs1.src = cultureSymbol[cultureChoice];
+vt1.textContent = cultureChoice;
+vs2.src = propertySymbol[propertyChoice];
+vt2.textContent = propertyChoice;
+vs3.src = financingSymbol[financingChoice];
+vt3.textContent = financingChoice;
+vs4.src = pricingSymbol[pricingChoice];
+vt4.textContent = pricingChoice;
+vs5.src = workplaceStructureSymbol[workplaceStructureChoice];
+vt5.textContent = workplaceStructureChoice;
+vs6.src = tacticSymbol[tacticChoice];
+vt6.textContent = tacticChoice;
+vs7.src = communitiesSymbol[communitiesChoice];
+vt7.textContent = communitiesChoice;
+vs8.src = wageModelSymbol[wageModelChoice];
+vt8.textContent = wageModelChoice;
