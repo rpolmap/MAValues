@@ -144,28 +144,12 @@ p {
   font-family: "Quicksand", sans-serif;
   text-align: center;
 }
-row {
-  font-size: min(5dvw, 32px);
-  color: hwb(0 90% 10%);
-  font-family: "Quicksand", sans-serif;
-  font-weight: bold;
-  width: min(200dvw, 800px);
-  padding-top: min(5dvw, 27px);
-  padding-bottom: min(5dvw, 27px);
-  border: none;
-  display: block;
-  margin: 0 auto;
-  margin-bottom: min(6dvw, 32px);
-  max-width: 90%;
-  text-align: center;
-}
 .row {
   display: flex;
   justify-content: center;
   gap: min(2.5dvw, 32px);
   margin-bottom: min(1.8dvw, 24px);
 }
-
 .item {
   display: flex;
   flex-direction: column;
