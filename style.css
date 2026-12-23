@@ -146,29 +146,29 @@ p {
   font-weight: bold;
 }
 .rows {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: min(5dvw, 36px) min(3dvw, 28px);
-  width: min(90dvw, 850px);
+  position: relative;
+  width: min(95dvw, 800px);
+  aspect-ratio: 16 / 9;
   margin: 0 auto;
 }
 .valueResult {
+  position: absolute;
+  width: 28%;
+  transform: translate(-50%, 0);
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
-  min-width: 0;
+  gap: min(1.5dvw, 10px);
   text-align: center;
 }
 .valueSymbol {
-  display: block;
-  width: min(14dvw, 72px);
+  width: min(12dvw, 72px);
   height: auto;
 }
 .valueText {
-  max-width: 100%;
   margin: 0;
-  font-size: min(3.2dvw, 16px);
-  line-height: 1.35;
-  word-break: normal;
+  font-size: min(3dvw, 18px);
+  line-height: 1.25;
+  color: hwb(0 90% 10%);
+  font-family: "Quicksand", sans-serif;
 }
