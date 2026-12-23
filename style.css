@@ -146,9 +146,7 @@ p {
   font-weight: bold;
 }
 .rows {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(20px, 4vw, 36px) clamp(12px, 3vw, 28px);
+  gap: min(5dvw, 36px) min(3dvw, 28px);
   width: min(90dvw, 850px);
   margin: 0 auto;
 }
@@ -164,14 +162,14 @@ p {
 
 .valueSymbol {
   display: block;
-  width: clamp(40px, 12vw, 60px);
+  width: min(14dvw, 72px);
   height: auto;
 }
 
 .valueText {
   max-width: 100%;
   margin: 0;
-  font-size: clamp(12px, 2vw, 16px);
+  font-size: min(3.2dvw, 16px);
   line-height: 1.35;
-  overflow-wrap: anywhere;
+  word-break: normal;
 }
