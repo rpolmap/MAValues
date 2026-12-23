@@ -147,7 +147,7 @@ p {
 }
 .rows {
   position: relative;
-  width: min(110dvw, 850px);
+  width: min(90dvw, 850px);
   aspect-ratio: 16 / 9;
   margin: 0 auto;
 }
