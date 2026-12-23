@@ -143,19 +143,25 @@ p {
   color: hwb(0 90% 10%);
   font-family: "Quicksand", sans-serif;
   text-align: center;
+  font-weight: bold;
 }
-.row {
-  display: flex;
-  justify-content: center;
-  gap: min(2.5dvw, 32px);
-  margin-bottom: min(1.8dvw, 24px);
+.rows {
+  position: relative;
+  width: min(90dvw, 800px);
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
 }
-.item {
-  display: flex;
-  flex-direction: column;
+.valueSymbol, .valueText {
+  position: absolute;
+  margin: 0;
   align-items: center;
   text-align: center;
   font-size: min(5dvw, 32px);
   color: hwb(0 90% 10%);
   font-family: "Quicksand", sans-serif;
+  transform: translate(-50%, -50%)
+}
+.valueSymbol {
+  width: min(12dvw, 80px);
+  height: auto;
 }
