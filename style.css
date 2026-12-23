@@ -159,9 +159,12 @@ p {
   font-size: min(2dvw, 16px);
   color: hwb(0 90% 10%);
   font-family: "Quicksand", sans-serif;
-  transform: translate(-50%, -50%)
+  transform: translate(-50%, 0)
 }
 .valueSymbol {
   width: min(12dvw, 80px);
   height: auto;
+}
+.valuesText {
+  max-width: 28%;
 }
