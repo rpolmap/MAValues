@@ -159,3 +159,19 @@ row {
   max-width: 90%;
   text-align: center;
 }
+.row {
+  display: flex;
+  justify-content: center;
+  gap: min(2.5dvw, 32px);
+  margin-bottom: min(1.8dvw, 24px);
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-size: min(5dvw, 32px);
+  color: hwb(0 90% 10%);
+  font-family: "Quicksand", sans-serif;
+}
