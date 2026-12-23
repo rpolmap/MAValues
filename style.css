@@ -172,3 +172,12 @@ p {
   color: hwb(0 90% 10%);
   font-family: "Quicksand", sans-serif;
 }
+@media (max-width: 650px) { /* mobile devices */
+  .rows {
+    aspect-ratio: 1 / 1;
+  }
+
+  .valueText {
+    font-size: min(3.5dvw, 15px);
+  }
+}
