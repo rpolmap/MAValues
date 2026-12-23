@@ -152,7 +152,6 @@ p {
   width: min(90dvw, 850px);
   margin: 0 auto;
 }
-
 .valueResult {
   display: flex;
   flex-direction: column;
@@ -161,13 +160,11 @@ p {
   min-width: 0;
   text-align: center;
 }
-
 .valueSymbol {
   display: block;
   width: min(14dvw, 72px);
   height: auto;
 }
-
 .valueText {
   max-width: 100%;
   margin: 0;
