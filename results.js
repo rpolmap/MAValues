@@ -421,6 +421,106 @@ if (nonAnarchistClosestMatch === "Geolibertarianism" && financingChoice != "Land
 
 let anarchistClosest = document.querySelector("#anarchistClosest")
 anarchistClosest.textContent = anarchistClosestMatch
+let nonAnarchistClosest = document.querySelector("#nonAnarchistClosest")
+nonAnarchistClosest.textContent = nonAnarchistClosestMatch
+let personalityClosest = document.querySelector("#personalityClosest")
+personalityClosest.textContent = personalityClosestMatch
+
+const cbox1closed = document.querySelector("#cbox1closed");
+const cbox2closed = document.querySelector("#cbox2closed");
+const cbox3closed = document.querySelector("#cbox3closed");
+const cbox1open = document.querySelector("#cbox1open");
+const cbox2open = document.querySelector("#cbox2open");
+const cbox3open = document.querySelector("#cbox3open");
+
+cbox1open.style.display = "none";
+cbox2open.style.display = "none";
+cbox3open.style.display = "none";
+
+function boxExpand() {
+  cbox1closed.style.display = "none";
+  cbox2closed.style.display = "none";
+  cbox3closed.style.display = "none";
+  cbox1open.style.display = "";
+  cbox2open.style.display = "";
+  cbox3open.style.display = "";
+}
+function boxClose() {
+  cbox1closed.style.display = "";
+  cbox2closed.style.display = "";
+  cbox3closed.style.display = "";
+  cbox1open.style.display = "none";
+  cbox2open.style.display = "none";
+  cbox3open.style.display = "none";
+}
+
+const anarchistFlagList = {
+  "Hoppeanism": "ideologies/hoppeanism.png",
+  "Rothbardianism": "ideologies/rothbardianism.png",
+  "Left-Rothbardianism": "ideologies/left rothbardianism.jpg",
+  "Agorism": "ideologies/agorism.png",
+  "Geoanarchism": "ideologies/geoanarchism.png",
+  "Mutualism": "ideologies/mutualism.jpg",
+  "Anarcho-Monarchism": "ideologies/anarcho monarchism.png",
+  "Egoism": "ideologies/egoism.webp",
+  "Anarcho-Frontierism": "ideologies/an-frontierism.png",
+  "Pink Capitalism": "ideologies/pink capitalism.svg"
+}
+const nonAnarchistFlagList = {
+  "Minarchism": "ideologies/minarchism.png",
+  "Geolibertarianism": "ideologies/geolibertarianism.png",
+  "Market Minarcho-Socialism": "ideologies/market minarcho-socialism.svg",
+  "Libertarian Monarchism": "ideologies/libertarian monarchism.png"
+}
+const personalityImageList = {
+  "Hans-Hermann Hoppe": "personalities/hoppe.jpg",
+  "Murray Rothbard": "personalities/rothbard.jpg",
+  "Samuel Edward Konkin": "personalities/konkin.jpg",
+  "Benjamin Tucker": "personalities/tucker.jpg",
+  "Pierre-Joseph Proudhon": "personalities/proudhon.jpg",
+  "Kevin Carson": "personalities/carson.jpg"
+}
+
+const anarchistFlag = document.querySelector("#anarchistFlag");
+anarchistFlag.src = anarchistFlagList[anarchistClosestMatch];
+const nonAnarchistFlag = document.querySelector("#nonAnarchistFlag");
+nonAnarchistFlag.src = nonAnarchistFlagList[nonAnarchistClosestMatch];
+const personalityImage = document.querySelector("#personalityImage");
+personalityImage.src = personalityImageList[personalityClosestMatch];
+
+const anarchistDescContent = {
+  "Hoppeanism": "A right-wing libertarian movement rooted in Hans-Hermann Hoppe’s writings that replaces state governance with private, gated \"covenant communities\" enforcing strict, socially conservative rules through property ownership and exclusionary contracts.",
+  "Rothbardianism": "The foundational theory of modern anarcho-capitalism, developed by Murray Rothbard, which seeks to privatize all state functions—including courts, police, and infrastructure—into competing free-market businesses.",
+  "Left-Rothbardianism": "A faction of market anarchists who use Rothbard’s private-property framework to critique corporate monopolies, state subsidies, and big business, aligning culturally with the political left.",
+  "Agorism": "A practical, non-violent activist strategy pioneered by Samuel Edward Konkin III that attempts to starve the state of tax revenue by conducting everyday business in untaxed cash, crypto, and grey-market networks.",
+  "Geoanarchism": "A stateless economic model based on Henry George’s ideas, where individuals keep the full value of their labor and buildings, while the rental value of raw land is shared to prevent land monopolies without a central government.",
+  "Mutualism": "The oldest school of modern anarchism, founded by Pierre-Joseph Proudhon, which advocates replacing state-backed banks and corporations with worker cooperatives, local credit unions, and direct, non-monopolistic trade.",
+  "Anarcho-Monarchism": "A fringe philosophical concept that imagines a society with no bureaucracy, taxes, or laws, relying instead on a powerless, traditional figurehead to prevent politicians from seizing control.",
+  "Egoism": "A radical anti-authoritarian philosophy stemming from 19th-century thinker Max Stirner that urges individuals to disregard laws, nationalism, and moral duties whenever they conflict with personal autonomy and self-interest.",
+  "Anarcho-Frontierism": "A subculture of libertarianism focused on escaping government jurisdiction by moving to unregulated physical or digital frontiers—such as seasteads, off-grid homesteads, or future private space colonies.",
+  "Pink Capitalism": "A real-world socioeconomic phenomenon where corporations and free markets actively cater to LGBTQ+ consumers and workers, driven by purchasing power rather than government mandates."
+}
+const nonAnarchistDescContent = {
+  "Minarchism": "A libertarian philosophy that seeks to minimize the size and scope of government, limiting it to essential functions such as protecting individual rights, enforcing contracts, and maintaining law and order.",
+  "Geolibertarianism": "A political ideology that combines libertarian principles with the ideas of Henry George, advocating for the collection of land rent to fund public goods while maintaining individual liberty and private property rights.",
+  "Market Minarcho-Socialism": "A hybrid economic system that blends elements of socialism and market economics, advocating for a minimal state that ensures social welfare while allowing for private enterprise and market competition.",
+  "Libertarian Monarchism": "A political theory that envisions a society where a monarch serves as a symbolic figurehead with limited powers, while the government operates under libertarian principles, emphasizing individual freedom and minimal state intervention."
+}
+const personalityDescContent = {
+  "Hans-Hermann Hoppe": "A German-American economist and libertarian theorist known for his work on property rights, argumentation ethics, and the concept of \"covenant communities\" as a means of achieving a stateless society.",
+  "Murray Rothbard": "An American economist, historian, and political theorist who was a leading figure in the development of modern libertarianism and anarcho-capitalism, advocating for the complete privatization of government functions.",
+  "Samuel Edward Konkin": "An American libertarian philosopher and activist who developed the theory of agorism, promoting counter-economic activity as a means to achieve a stateless society.",
+  "Benjamin Tucker": "An American individualist anarchist and publisher who advocated for free-market socialism, mutualism, and the abolition of state intervention in economic affairs.",
+  "Pierre-Joseph Proudhon": "A French philosopher and socialist who is considered one of the founders of modern anarchism, advocating for mutualism, workers' self-management, and the critique of private property.",
+  "Kevin Carson": "An American economist and libertarian theorist who focuses on mutualism, market anarchism, and critiques of corporate capitalism, emphasizing decentralized economic structures and cooperative ownership."
+}
+
+let anarchistDesc = document.querySelector("#anarchistDesc")
+anarchistDesc.textContent = anarchistDescContent[anarchistClosestMatch]
+let nonAnarchistDesc = document.querySelector("#nonAnarchistDesc")
+nonAnarchistDesc.textContent = nonAnarchistDescContent[nonAnarchistClosestMatch]
+let personalityDesc = document.querySelector("#personalityDesc")
+personalityDesc.textContent = personalityDescContent[personalityClosestMatch]
 
 const cultureSymbol = {
   "Conservative": "pictures/conservative.svg",
