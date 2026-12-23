@@ -146,6 +146,8 @@ p {
   font-weight: bold;
 }
 .rows {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: min(5dvw, 36px) min(3dvw, 28px);
   width: min(90dvw, 850px);
   margin: 0 auto;
@@ -153,7 +155,7 @@ p {
 
 .valueResult {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   align-items: center;
   gap: 12px;
   min-width: 0;
