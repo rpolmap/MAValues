@@ -419,12 +419,18 @@ if (nonAnarchistClosestMatch === "Geolibertarianism" && financingChoice != "Land
   .sort((a, b) => b[1] - a[1])[1][0];
 }
 
-let anarchistClosest = document.querySelector("#anarchistClosest")
-anarchistClosest.textContent = anarchistClosestMatch
-let nonAnarchistClosest = document.querySelector("#nonAnarchistClosest")
-nonAnarchistClosest.textContent = nonAnarchistClosestMatch
-let personalityClosest = document.querySelector("#personalityClosest")
-personalityClosest.textContent = personalityClosestMatch
+let anarchistClosestClosed = document.querySelector("#anarchistClosestClosed")
+anarchistClosestClosed.textContent = anarchistClosestMatch
+let nonAnarchistClosestClosed = document.querySelector("#nonAnarchistClosestClosed")
+nonAnarchistClosestClosed.textContent = nonAnarchistClosestMatch
+let personalityClosestClosed = document.querySelector("#personalityClosestClosed")
+personalityClosestClosed.textContent = personalityClosestMatch
+let personalityClosestOpen = document.querySelector("#anarchistClosestOpen")
+personalityClosestOpen.textContent = anarchistClosestMatch
+let nonAnarchistClosestOpen = document.querySelector("#nonAnarchistClosestOpen")
+nonAnarchistClosestOpen.textContent = nonAnarchistClosestMatch
+let personalityClosestOpen = document.querySelector("#personalityClosestOpen")
+personalityClosestOpen.textContent = personalityClosestMatch
 
 const cbox1closed = document.querySelector("#cbox1closed");
 const cbox2closed = document.querySelector("#cbox2closed");
