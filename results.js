@@ -470,7 +470,8 @@ const nonAnarchistFlagList = {
   "Minarchism": "ideologies/minarchism.png",
   "Geolibertarianism": "ideologies/geolibertarianism.png",
   "Market Minarcho-Socialism": "ideologies/market minarcho-socialism.svg",
-  "Libertarian Monarchism": "ideologies/libertarian monarchism.png"
+  "Libertarian Monarchism": "ideologies/libertarian monarchism.png",
+  "Objectivism": "ideologies/objectivism.png"
 }
 const personalityImageList = {
   "Hans-Hermann Hoppe": "personalities/hoppe.jpg",
