@@ -425,8 +425,8 @@ let nonAnarchistClosestClosed = document.querySelector("#nonAnarchistClosestClos
 nonAnarchistClosestClosed.textContent = nonAnarchistClosestMatch
 let personalityClosestClosed = document.querySelector("#personalityClosestClosed")
 personalityClosestClosed.textContent = personalityClosestMatch
-let personalityClosestOpen = document.querySelector("#anarchistClosestOpen")
-personalityClosestOpen.textContent = anarchistClosestMatch
+let anarchistClosestOpen = document.querySelector("#anarchistClosestOpen")
+anarchistClosestOpen.textContent = anarchistClosestMatch
 let nonAnarchistClosestOpen = document.querySelector("#nonAnarchistClosestOpen")
 nonAnarchistClosestOpen.textContent = nonAnarchistClosestMatch
 let personalityClosestOpen = document.querySelector("#personalityClosestOpen")
@@ -511,7 +511,8 @@ const nonAnarchistDescContent = {
   "Minarchism": "A libertarian philosophy that seeks to minimize the size and scope of government, limiting it to essential functions such as protecting individual rights, enforcing contracts, and maintaining law and order.",
   "Geolibertarianism": "A political ideology that combines libertarian principles with the ideas of Henry George, advocating for the collection of land rent to fund public goods while maintaining individual liberty and private property rights.",
   "Market Minarcho-Socialism": "A hybrid economic system that blends elements of socialism and market economics, advocating for a minimal state that ensures social welfare while allowing for private enterprise and market competition.",
-  "Libertarian Monarchism": "A political theory that envisions a society where a monarch serves as a symbolic figurehead with limited powers, while the government operates under libertarian principles, emphasizing individual freedom and minimal state intervention."
+  "Libertarian Monarchism": "A political theory that envisions a society where a monarch serves as a symbolic figurehead with limited powers, while the government operates under libertarian principles, emphasizing individual freedom and minimal state intervention.",
+  "Objectivism": "A philosophy developed by Ayn Rand that holds that reality exists independently of human feelings, reason is the only way to understand it, and pursuing one's own happiness through productive achievement and free-market capitalism is the highest moral purpose."
 }
 const personalityDescContent = {
   "Hans-Hermann Hoppe": "A German-American economist and libertarian theorist known for his work on property rights, argumentation ethics, and the concept of \"covenant communities\" as a means of achieving a stateless society.",
