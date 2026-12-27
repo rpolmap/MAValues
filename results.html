@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-US">
   <head>
-    <meta charset=utf-8>
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Results</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -9,31 +9,31 @@
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="results.js" defer></script>
+    <style>
+      #r1 { top: 8%; left: 20%; }
+      #r2 { top: 8%; left: 50%; }
+      #r3 { top: 8%; left: 80%; }
+      #r4 { top: 41%; left: 20%; }
+      #r5 { top: 41%; left: 50%; }
+      #r6 { top: 41%; left: 80%; }
+      #r7 { top: 74%; left: 20%; }
+      #r8 { top: 74%; left: 50%; }
+      @media (max-width: 650px) {
+        #r1 { top: 4%; }
+        #r2 { top: 4%; }
+        #r3 { top: 4%; }
+        #r4 { top: 38%; }
+        #r5 { top: 38%; }
+        #r6 { top: 38%; }
+        #r7 { top: 72%; }
+        #r8 { top: 72%; }
+      }
+      .closestText { top: 8%; left: 65%; }
+      .closestSymbol { top: 50%; left: 18%; }
+      .closestDesc { top: 72%; left: 50%; }
+      .openBox, .closeBox { top: 96%; left: 96%; }
+    </style>
   </head>
-  <style>
-    #r1 { top: 8%; left: 20%; }
-    #r2 { top: 8%; left: 50%; }
-    #r3 { top: 8%; left: 80%; }
-    #r4 { top: 41%; left: 20%; }
-    #r5 { top: 41%; left: 50%; }
-    #r6 { top: 41%; left: 80%; }
-    #r7 { top: 74%; left: 20%; }
-    #r8 { top: 74%; left: 50%; }
-    @media {
-      #r1 { top: 4%; }
-      #r2 { top: 4%; }
-      #r3 { top: 4%; }
-      #r4 { top: 38%; }
-      #r5 { top: 38%; }
-      #r6 { top: 38%; }
-      #r7 { top: 72%; }
-      #r8 { top: 72%; }
-    }
-    .closestText { top: 8%; left: 65%; }
-    .closestSymbol { top: 50%; left: 8%; }
-    .closestDesc { top: 74%; left: 50%; }
-    .openBox, .closeBox { top: 98%; left: 98%; }
-  </style>
   <body>
     <h2>MAValues</h2>
     <p>Results</p>
@@ -74,19 +74,19 @@
     <div class="closestBox" id="cbox1closed">
       <p class="closestText" id="anarchistClosestClosed"></p>
       <button class="openBox" onclick="boxExpand()">
-        <img src="ui/arrowdown.png">
+        <img src="ui/arrowdown.png" alt="Expand">
       </button>
-      </div>
+    </div>
     <div class="closestBox" id="cbox2closed">
       <p class="closestText" id="nonAnarchistClosestClosed"></p>
       <button class="openBox" onclick="boxExpand()">
-        <img src="ui/arrowdown.png">
+        <img src="ui/arrowdown.png" alt="Expand">
       </button>
     </div>
     <div class="closestBox" id="cbox3closed">
       <p class="closestText" id="personalityClosestClosed"></p>
       <button class="openBox" onclick="boxExpand()">
-        <img src="ui/arrowdown.png">
+        <img src="ui/arrowdown.png" alt="Expand">
       </button>
     </div>
     <div class="closestBox" id="cbox1open">
@@ -94,15 +94,15 @@
       <p class="closestText" id="anarchistClosestOpen"></p>
       <p class="closestDesc" id="anarchistDesc"></p>
       <button class="closeBox" onclick="boxClose()">
-        <img src="ui/arrowup.png">
+        <img src="ui/arrowup.png" alt="Collapse">
       </button>
-      </div>
+    </div>
     <div class="closestBox" id="cbox2open">
       <img class="closestSymbol" id="nonAnarchistFlag">
       <p class="closestText" id="nonAnarchistClosestOpen"></p>
       <p class="closestDesc" id="nonAnarchistDesc"></p>
       <button class="closeBox" onclick="boxClose()">
-        <img src="ui/arrowup.png">
+        <img src="ui/arrowup.png" alt="Collapse">
       </button>
     </div>
     <div class="closestBox" id="cbox3open">
@@ -110,7 +110,7 @@
       <p class="closestText" id="personalityClosestOpen"></p>
       <p class="closestDesc" id="personalityDesc"></p>
       <button class="closeBox" onclick="boxClose()">
-        <img src="ui/arrowup.png">
+        <img src="ui/arrowup.png" alt="Collapse">
       </button>
     </div>
   </body>
