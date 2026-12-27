@@ -257,31 +257,38 @@ p {
 
 .openBox,
 .closeBox {
-  transform: translate(-100%, -100%); /* anchors cleanly to bottom-right */
+  position: absolute;
+  right: min(3dvw, 18px);
+  bottom: min(3dvw, 18px);
+  left: auto;
+  top: auto;
+  transform: none;
   background-color: hwb(0 17% 83%);
   border: none;
   border-radius: 50%;
-  width: min(10dvw, 48px);
-  height: min(10dvw, 48px);
-  padding: min(2dvw, 10px);
+  width: 44px;
+  height: 44px;
+  padding: 0;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: transform 0.15s ease, background-color 0.15s ease;
 }
 
 .openBox img,
 .closeBox img {
-  width: 100%;
-  height: 100%;
+  width: 22px;
+  height: 22px;
+  max-width: 22px;
+  max-height: 22px;
   object-fit: contain;
+  display: block;
 }
 
 .openBox:hover,
 .closeBox:hover {
   background-color: hwb(0 90% 10%);
-  transform: translate(-100%, -100%) scale(0.95);
+  transform: scale(0.95);
 }
 
 @media (max-width: 650px) { /* mobile devices */
